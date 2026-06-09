@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>информационный пузырь</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stats-panel">
+    <div class="stat">
+        <span class="stat-label">любимая тема</span>
+        <span class="stat-value" id="favTopic">—</span>
+    </div>
+    <div class="stat">
+        <span class="stat-label">пузырь</span>
+        <span class="stat-value" id="biasValue">0%</span>
+    </div>
+    <div class="stat">
+        <span class="stat-label">лайков</span>
+        <span class="stat-value" id="likesCount">0</span>
+    </div>
+</div>
+
+<div class="interests-section">
+    <div class="interests-title">ваши интересы</div>
+    <div class="interests-cloud" id="interestsCloud"></div>
+</div>
+
+<div class="button-bar">
+    <button id="resetBtn">сломать пузырь</button>
+    <button id="randomEventBtn">случайное событие</button>
+</div>
+
+<div class="feed" id="feed"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
